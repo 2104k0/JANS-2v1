@@ -1,8 +1,8 @@
 # JANS 2v1
 
-![Just Another Night Shift game artwork](assets/banner.png)
+![JANS 2v1 banner — two thieves versus one guard](assets/banner.png)
 
-*Original game artwork by JANS.*
+*Original game artwork by JANS, arranged for this mod.*
 
 Three-player private matches and team selection for [Just Another Night Shift](https://store.steampowered.com/app/2331130/Just_Another_Night_Shift/).
 
