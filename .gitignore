@@ -1,0 +1,9 @@
+*.pak
+*.uasset
+*.uexp
+*.ubulk
+*.exe
+*.zip
+__pycache__/
+.test/
+MEMORY.md
