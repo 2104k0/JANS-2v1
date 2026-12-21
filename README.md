@@ -28,7 +28,7 @@ For a custom Steam library, you can also run from PowerShell:
 .\Install.ps1 -GameDir 'E:\SteamLibrary\steamapps\common\JustAnotherNightShift'
 ```
 
-If another version of the mod is installed, uninstall it using the installer from that release before upgrading. Friends should leave any previous rooms before accepting a new invitation. The waiting screen may show four placeholder slots in 2v1; the mode starts when three players have joined.
+If another version of the mod is installed, uninstall it using the installer from that release before upgrading. Friends should leave any previous rooms before accepting a new invitation. The 2v1 waiting screen shows two guest slots and starts when three players have joined.
 
 ## Compatibility
 

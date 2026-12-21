@@ -5,7 +5,7 @@
   "base_pak_name": "JustAnotherNightShift2-WindowsNoEditor.pak",
   "base_pak_sha256": "7aaef0b768ac412adaf3039f100b14588f464b83443f3c85c175adff8653134f",
   "output_pak_name": "JANS_2v1_P.pak",
-  "output_pak_sha256": "3140bb119bc0009a16ee698ae51c65c32379d987e261c978e52b0d737e8c85da",
+  "output_pak_sha256": "186c9432f45a0fb95459436ea42231944ba591bac3797553f7d85c55e80c5b62",
   "patches": [
     {
       "path": "JustAnotherNightShift2/Content/Heist/Levels/GamePlay/Character_Pick_W.uasset",
@@ -1886,7 +1886,7 @@
     {
       "path": "JustAnotherNightShift2/Content/Heist/Levels/GamePlay/GamePlay_GM.uasset",
       "source_sha256": "d5f220ade224b446573a90dd0bc406cabfb5c4dba11a31f72eb703ec1f76c689",
-      "target_sha256": "4486c581f5562bd9940d52b937edd471d1fa12d5f920b1a9a06bf3a4dc61fc7c",
+      "target_sha256": "cff2c095a080e7ab0dcd92ea043a6ad03f9f140cc3fdd977ea339be73e0c65ac",
       "source_size": 22672,
       "target_size": 22696,
       "ops": [
@@ -1960,7 +1960,7 @@
         ],
         [
           "insert",
-          "xMs="
+          "Scw="
         ],
         [
           "copy",
@@ -1996,7 +1996,7 @@
         ],
         [
           "insert",
-          "A5A="
+          "iJA="
         ],
         [
           "copy",
@@ -2014,7 +2014,7 @@
         ],
         [
           "insert",
-          "q+g="
+          "MOk="
         ],
         [
           "copy",
@@ -2023,7 +2023,7 @@
         ],
         [
           "insert",
-          "tuk="
+          "O+o="
         ],
         [
           "copy",
@@ -2032,7 +2032,7 @@
         ],
         [
           "insert",
-          "8uk="
+          "d+o="
         ],
         [
           "copy",
@@ -2041,7 +2041,7 @@
         ],
         [
           "insert",
-          "2uo="
+          "X+s="
         ],
         [
           "copy",
@@ -2050,7 +2050,7 @@
         ],
         [
           "insert",
-          "Zes="
+          "6us="
         ],
         [
           "copy",
@@ -2059,7 +2059,7 @@
         ],
         [
           "insert",
-          "oes="
+          "Juw="
         ],
         [
           "copy",
@@ -2068,7 +2068,7 @@
         ],
         [
           "insert",
-          "3es="
+          "Yuw="
         ],
         [
           "copy",
@@ -2077,7 +2077,7 @@
         ],
         [
           "insert",
-          "v+w="
+          "RO0="
         ],
         [
           "copy",
@@ -2086,7 +2086,7 @@
         ],
         [
           "insert",
-          "p+0="
+          "LO4="
         ],
         [
           "copy",
@@ -2095,7 +2095,7 @@
         ],
         [
           "insert",
-          "Nu4="
+          "u+4="
         ],
         [
           "copy",
@@ -2104,7 +2104,7 @@
         ],
         [
           "insert",
-          "ru8="
+          "M/A="
         ],
         [
           "copy",
@@ -2113,7 +2113,7 @@
         ],
         [
           "insert",
-          "9fk="
+          "evo="
         ],
         [
           "copy",
@@ -2122,7 +2122,7 @@
         ],
         [
           "insert",
-          "z/4="
+          "VP8="
         ],
         [
           "copy",
@@ -2131,7 +2131,7 @@
         ],
         [
           "insert",
-          "8QMB"
+          "dgQB"
         ],
         [
           "copy",
@@ -2140,7 +2140,7 @@
         ],
         [
           "insert",
-          "fxI="
+          "BBM="
         ],
         [
           "copy",
@@ -2149,7 +2149,7 @@
         ],
         [
           "insert",
-          "MhY="
+          "txY="
         ],
         [
           "copy",
@@ -2158,7 +2158,7 @@
         ],
         [
           "insert",
-          "kCQ="
+          "FSU="
         ],
         [
           "copy",
@@ -2167,7 +2167,7 @@
         ],
         [
           "insert",
-          "LDI="
+          "sTI="
         ],
         [
           "copy",
@@ -2176,7 +2176,7 @@
         ],
         [
           "insert",
-          "VnA="
+          "23A="
         ],
         [
           "copy",
@@ -2185,7 +2185,7 @@
         ],
         [
           "insert",
-          "XXo="
+          "4no="
         ],
         [
           "copy",
@@ -2194,7 +2194,7 @@
         ],
         [
           "insert",
-          "T4I="
+          "1II="
         ],
         [
           "copy",
@@ -2203,7 +2203,7 @@
         ],
         [
           "insert",
-          "poI="
+          "K4M="
         ],
         [
           "copy",
@@ -2212,7 +2212,7 @@
         ],
         [
           "insert",
-          "uYw="
+          "Po0="
         ],
         [
           "copy",
@@ -2230,7 +2230,7 @@
         ],
         [
           "insert",
-          "6Iw="
+          "bY0="
         ],
         [
           "copy",
@@ -2239,7 +2239,7 @@
         ],
         [
           "insert",
-          "+KA="
+          "faE="
         ],
         [
           "copy",
@@ -2257,7 +2257,7 @@
         ],
         [
           "insert",
-          "XaM="
+          "4qM="
         ],
         [
           "copy",
@@ -2266,7 +2266,7 @@
         ],
         [
           "insert",
-          "Pbc="
+          "wrc="
         ],
         [
           "copy",
@@ -2275,7 +2275,7 @@
         ],
         [
           "insert",
-          "v8U="
+          "RMY="
         ],
         [
           "copy",
@@ -2284,7 +2284,7 @@
         ],
         [
           "insert",
-          "lco="
+          "Gss="
         ],
         [
           "copy",
@@ -2293,7 +2293,7 @@
         ],
         [
           "insert",
-          "oco="
+          "Jss="
         ],
         [
           "copy",
@@ -2302,7 +2302,7 @@
         ],
         [
           "insert",
-          "Scs="
+          "zss="
         ],
         [
           "copy",
@@ -2314,9 +2314,9 @@
     {
       "path": "JustAnotherNightShift2/Content/Heist/Levels/GamePlay/GamePlay_GM.uexp",
       "source_sha256": "9cb69ed7a35ec81d2b7f933fcfe41c3d51dde03d4eaaaf4f266fae91922850e3",
-      "target_sha256": "64e799e3d80ad86b1783dd3883f87a9f46bc363f358de1f046f2cbc8ac0b8935",
+      "target_sha256": "193df686e353d31903a920b94312ecd23769ccb8ec4b4c67fe741b3b67327483",
       "source_size": 92630,
-      "target_size": 95008,
+      "target_size": 95141,
       "ops": [
         [
           "copy",
@@ -2325,7 +2325,7 @@
         ],
         [
           "insert",
-          "MEg="
+          "nUg="
         ],
         [
           "copy",
@@ -2334,12 +2334,12 @@
         ],
         [
           "insert",
-          "/GU="
+          "gWY="
         ],
         [
           "copy",
           10745,
-          14786
+          3079
         ],
         [
           "insert",
@@ -2347,12 +2347,21 @@
         ],
         [
           "copy",
-          25554,
+          13835,
           2
         ],
         [
           "insert",
-          "CwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsL"
+          "CwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsL"
+        ],
+        [
+          "copy",
+          13873,
+          11658
+        ],
+        [
+          "insert",
+          "Bn5DAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCws="
         ],
         [
           "copy",
@@ -2361,7 +2370,7 @@
         ],
         [
           "insert",
-          "BrlD"
+          "BiZE"
         ],
         [
           "copy",
@@ -2379,7 +2388,7 @@
         ],
         [
           "insert",
-          "Bu9DAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BlxEAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2388,7 +2397,7 @@
         ],
         [
           "insert",
-          "BjlEAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BqZEAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2397,7 +2406,7 @@
         ],
         [
           "insert",
-          "Bp9EAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BgxFAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2406,7 +2415,7 @@
         ],
         [
           "insert",
-          "BgVFAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BnJFAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2415,7 +2424,7 @@
         ],
         [
           "insert",
-          "BmtFAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BthFAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2424,7 +2433,7 @@
         ],
         [
           "insert",
-          "BtFFAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "Bj5GAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2433,7 +2442,7 @@
         ],
         [
           "insert",
-          "BjdGAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BqRGAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2442,7 +2451,7 @@
         ],
         [
           "insert",
-          "Bp1GAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
+          "BgpHAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLCw=="
         ],
         [
           "copy",
@@ -2451,7 +2460,58 @@
         ],
         [
           "insert",
-          "BgNHAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLBtNCAAAECw=="
+          "BnBHAAALCwsLCwsLCwsLCwsLCwsLCwsLCwsLBtNCAAAECw=="
+        ],
+        [
+          "copy",
+          13824,
+          41
+        ],
+        [
+          "copy",
+          13816,
+          31
+        ],
+        [
+          "insert",
+          "mQE="
+        ],
+        [
+          "copy",
+          13849,
+          3
+        ],
+        [
+          "copy",
+          13377,
+          29
+        ],
+        [
+          "insert",
+          "mQE="
+        ],
+        [
+          "copy",
+          13408,
+          15
+        ],
+        [
+          "insert",
+          "mQE="
+        ],
+        [
+          "copy",
+          13425,
+          10
+        ],
+        [
+          "insert",
+          "Fga6CA=="
+        ],
+        [
+          "copy",
+          13906,
+          2
         ],
         [
           "copy",
@@ -2492,7 +2552,7 @@
         ],
         [
           "insert",
-          "Bp0oAAAH6kMAADhH"
+          "Bp0oAAAHV0QAADhH"
         ],
         [
           "copy",
@@ -2506,7 +2566,7 @@
         ],
         [
           "insert",
-          "BjMqAAAGMyoAAAcgRAAAOEcBAQAAABEBAAAFAAAAHA=="
+          "BjMqAAAGMyoAAAeNRAAAOEcBAQAAABEBAAAFAAAAHA=="
         ],
         [
           "copy",
@@ -2560,7 +2620,7 @@
         ],
         [
           "insert",
-          "HwAGayoAAAeGRAAAOEcB"
+          "HwAGayoAAAfzRAAAOEcB"
         ],
         [
           "copy",
@@ -2682,7 +2742,7 @@
         ],
         [
           "insert",
-          "HwAGpS0AAAfsRAAAOEcAAQAAADYAAAALAAAAAQ=="
+          "HwAGpS0AAAdZRQAAOEcAAQAAADYAAAALAAAAAQ=="
         ],
         [
           "copy",
@@ -2727,7 +2787,7 @@
         ],
         [
           "insert",
-          "HwAG+zsAAAdSRQAAOEcAAQAAADYAAAAOAAAAAQ=="
+          "HwAG+zsAAAe/RQAAOEcAAQAAADYAAAAOAAAAAQ=="
         ],
         [
           "copy",
@@ -2826,7 +2886,7 @@
         ],
         [
           "insert",
-          "HwAGpTwAAAe4RQAAOEcAAQAAADYAAAALAAAAAQ=="
+          "HwAGpTwAAAclRgAAOEcAAQAAADYAAAALAAAAAQ=="
         ],
         [
           "copy",
@@ -2871,7 +2931,7 @@
         ],
         [
           "insert",
-          "HwAGhj4AAAceRgAAOEcAAQAAADYAAAAOAAAAAQ=="
+          "HwAGhj4AAAeLRgAAOEcAAQAAADYAAAAOAAAAAQ=="
         ],
         [
           "copy",
@@ -2970,7 +3030,7 @@
         ],
         [
           "insert",
-          "HwAGMD8AAAeERgAAOEcAAQAAADYAAAASAAAAAQ=="
+          "HwAGMD8AAAfxRgAAOEcAAQAAADYAAAASAAAAAQ=="
         ],
         [
           "copy",
@@ -3015,7 +3075,7 @@
         ],
         [
           "insert",
-          "HwAGpkEAAAfqRgAAOEcAAQAAADYAAAAUAAAAAQ=="
+          "HwAGpkEAAAdXRwAAOEcAAQAAADYAAAAUAAAAAQ=="
         ],
         [
           "copy",
@@ -3763,6 +3823,1205 @@
           "copy",
           87358,
           5272
+        ]
+      ]
+    },
+    {
+      "path": "JustAnotherNightShift2/Content/Heist/Levels/GamePlay/Loading_W.uasset",
+      "source_sha256": "ec1933e31878997a47ce476b5067a2ea45f44ddc79d0b2c9dfce005f6ebbc099",
+      "target_sha256": "cd404ba3b00d705802996dd48e2e5be1cf211f62363cfeb55ed9b2c5a7071079",
+      "source_size": 23751,
+      "target_size": 23775,
+      "ops": [
+        [
+          "copy",
+          0,
+          24
+        ],
+        [
+          "insert",
+          "3w=="
+        ],
+        [
+          "copy",
+          25,
+          16
+        ],
+        [
+          "insert",
+          "Hw=="
+        ],
+        [
+          "copy",
+          42,
+          19
+        ],
+        [
+          "insert",
+          "4w=="
+        ],
+        [
+          "copy",
+          62,
+          7
+        ],
+        [
+          "insert",
+          "8w=="
+        ],
+        [
+          "copy",
+          70,
+          3
+        ],
+        [
+          "insert",
+          "Iw=="
+        ],
+        [
+          "copy",
+          74,
+          43
+        ],
+        [
+          "insert",
+          "Hw=="
+        ],
+        [
+          "copy",
+          118,
+          47
+        ],
+        [
+          "insert",
+          "ww=="
+        ],
+        [
+          "copy",
+          166,
+          3
+        ],
+        [
+          "insert",
+          "S+Q="
+        ],
+        [
+          "copy",
+          171,
+          18
+        ],
+        [
+          "insert",
+          "xw=="
+        ],
+        [
+          "copy",
+          190,
+          7457
+        ],
+        [
+          "insert",
+          "TW9kVGhyZWVQbGF5ZXJzAHqY15M="
+        ],
+        [
+          "copy",
+          7643,
+          2828
+        ],
+        [
+          "insert",
+          "Dw8="
+        ],
+        [
+          "copy",
+          10473,
+          6
+        ],
+        [
+          "insert",
+          "3w=="
+        ],
+        [
+          "copy",
+          10480,
+          103
+        ],
+        [
+          "insert",
+          "7g=="
+        ],
+        [
+          "copy",
+          10584,
+          103
+        ],
+        [
+          "insert",
+          "G20="
+        ],
+        [
+          "copy",
+          10689,
+          102
+        ],
+        [
+          "insert",
+          "VW0="
+        ],
+        [
+          "copy",
+          10793,
+          102
+        ],
+        [
+          "insert",
+          "jw=="
+        ],
+        [
+          "copy",
+          10896,
+          95
+        ],
+        [
+          "insert",
+          "zQ=="
+        ],
+        [
+          "copy",
+          10992,
+          7
+        ],
+        [
+          "insert",
+          "yQ=="
+        ],
+        [
+          "copy",
+          11000,
+          103
+        ],
+        [
+          "insert",
+          "lnU="
+        ],
+        [
+          "copy",
+          11105,
+          102
+        ],
+        [
+          "insert",
+          "+w=="
+        ],
+        [
+          "copy",
+          11208,
+          103
+        ],
+        [
+          "insert",
+          "QXg="
+        ],
+        [
+          "copy",
+          11313,
+          102
+        ],
+        [
+          "insert",
+          "C3w="
+        ],
+        [
+          "copy",
+          11417,
+          102
+        ],
+        [
+          "insert",
+          "lX4="
+        ],
+        [
+          "copy",
+          11521,
+          102
+        ],
+        [
+          "insert",
+          "2w=="
+        ],
+        [
+          "copy",
+          11624,
+          103
+        ],
+        [
+          "insert",
+          "RH8="
+        ],
+        [
+          "copy",
+          11729,
+          102
+        ],
+        [
+          "insert",
+          "tH8="
+        ],
+        [
+          "copy",
+          11833,
+          102
+        ],
+        [
+          "insert",
+          "aoA="
+        ],
+        [
+          "copy",
+          11937,
+          102
+        ],
+        [
+          "insert",
+          "IIE="
+        ],
+        [
+          "copy",
+          12041,
+          102
+        ],
+        [
+          "insert",
+          "1g=="
+        ],
+        [
+          "copy",
+          12144,
+          103
+        ],
+        [
+          "insert",
+          "rYM="
+        ],
+        [
+          "copy",
+          12249,
+          102
+        ],
+        [
+          "insert",
+          "hIU="
+        ],
+        [
+          "copy",
+          12353,
+          102
+        ],
+        [
+          "insert",
+          "W4c="
+        ],
+        [
+          "copy",
+          12457,
+          102
+        ],
+        [
+          "insert",
+          "Mok="
+        ],
+        [
+          "copy",
+          12561,
+          102
+        ],
+        [
+          "insert",
+          "0A=="
+        ],
+        [
+          "copy",
+          12664,
+          103
+        ],
+        [
+          "insert",
+          "p4w="
+        ],
+        [
+          "copy",
+          12769,
+          102
+        ],
+        [
+          "insert",
+          "fo4="
+        ],
+        [
+          "copy",
+          12873,
+          102
+        ],
+        [
+          "insert",
+          "VZA="
+        ],
+        [
+          "copy",
+          12977,
+          102
+        ],
+        [
+          "insert",
+          "LJI="
+        ],
+        [
+          "copy",
+          13081,
+          102
+        ],
+        [
+          "insert",
+          "A5Q="
+        ],
+        [
+          "copy",
+          13185,
+          102
+        ],
+        [
+          "insert",
+          "2g=="
+        ],
+        [
+          "copy",
+          13288,
+          103
+        ],
+        [
+          "insert",
+          "sZc="
+        ],
+        [
+          "copy",
+          13393,
+          102
+        ],
+        [
+          "insert",
+          "iJk="
+        ],
+        [
+          "copy",
+          13497,
+          102
+        ],
+        [
+          "insert",
+          "Jps="
+        ],
+        [
+          "copy",
+          13601,
+          102
+        ],
+        [
+          "insert",
+          "/Q=="
+        ],
+        [
+          "copy",
+          13704,
+          103
+        ],
+        [
+          "insert",
+          "1A=="
+        ],
+        [
+          "copy",
+          13808,
+          103
+        ],
+        [
+          "insert",
+          "q6A="
+        ],
+        [
+          "copy",
+          13913,
+          102
+        ],
+        [
+          "insert",
+          "gqI="
+        ],
+        [
+          "copy",
+          14017,
+          102
+        ],
+        [
+          "insert",
+          "WaQ="
+        ],
+        [
+          "copy",
+          14121,
+          102
+        ],
+        [
+          "insert",
+          "MKY="
+        ],
+        [
+          "copy",
+          14225,
+          102
+        ],
+        [
+          "insert",
+          "B6g="
+        ],
+        [
+          "copy",
+          14329,
+          102
+        ],
+        [
+          "insert",
+          "3g=="
+        ],
+        [
+          "copy",
+          14432,
+          103
+        ],
+        [
+          "insert",
+          "Fqs="
+        ],
+        [
+          "copy",
+          14537,
+          102
+        ],
+        [
+          "insert",
+          "s6s="
+        ],
+        [
+          "copy",
+          14641,
+          102
+        ],
+        [
+          "insert",
+          "VKw="
+        ],
+        [
+          "copy",
+          14745,
+          102
+        ],
+        [
+          "insert",
+          "9Q=="
+        ],
+        [
+          "copy",
+          14848,
+          103
+        ],
+        [
+          "insert",
+          "lq0="
+        ],
+        [
+          "copy",
+          14953,
+          102
+        ],
+        [
+          "insert",
+          "3A=="
+        ],
+        [
+          "copy",
+          15056,
+          103
+        ],
+        [
+          "insert",
+          "S64="
+        ],
+        [
+          "copy",
+          15161,
+          102
+        ],
+        [
+          "insert",
+          "4w=="
+        ],
+        [
+          "copy",
+          15264,
+          103
+        ],
+        [
+          "insert",
+          "Ka8="
+        ],
+        [
+          "copy",
+          15369,
+          102
+        ],
+        [
+          "insert",
+          "b68="
+        ],
+        [
+          "copy",
+          15473,
+          102
+        ],
+        [
+          "insert",
+          "3g=="
+        ],
+        [
+          "copy",
+          15576,
+          103
+        ],
+        [
+          "insert",
+          "drA="
+        ],
+        [
+          "copy",
+          15681,
+          102
+        ],
+        [
+          "insert",
+          "vLA="
+        ],
+        [
+          "copy",
+          15785,
+          102
+        ],
+        [
+          "insert",
+          "ArE="
+        ],
+        [
+          "copy",
+          15889,
+          102
+        ],
+        [
+          "insert",
+          "cbE="
+        ],
+        [
+          "copy",
+          15993,
+          102
+        ],
+        [
+          "insert",
+          "CbI="
+        ],
+        [
+          "copy",
+          16097,
+          102
+        ],
+        [
+          "insert",
+          "T7I="
+        ],
+        [
+          "copy",
+          16201,
+          102
+        ],
+        [
+          "insert",
+          "lbI="
+        ],
+        [
+          "copy",
+          16305,
+          102
+        ],
+        [
+          "insert",
+          "BLM="
+        ],
+        [
+          "copy",
+          16409,
+          102
+        ],
+        [
+          "insert",
+          "nLM="
+        ],
+        [
+          "copy",
+          16513,
+          102
+        ],
+        [
+          "insert",
+          "VLQ="
+        ],
+        [
+          "copy",
+          16617,
+          102
+        ],
+        [
+          "insert",
+          "DLU="
+        ],
+        [
+          "copy",
+          16721,
+          102
+        ],
+        [
+          "insert",
+          "6A=="
+        ],
+        [
+          "copy",
+          16824,
+          103
+        ],
+        [
+          "insert",
+          "Z7Y="
+        ],
+        [
+          "copy",
+          16929,
+          102
+        ],
+        [
+          "insert",
+          "H7c="
+        ],
+        [
+          "copy",
+          17033,
+          102
+        ],
+        [
+          "insert",
+          "+w=="
+        ],
+        [
+          "copy",
+          17136,
+          103
+        ],
+        [
+          "insert",
+          "s7g="
+        ],
+        [
+          "copy",
+          17241,
+          102
+        ],
+        [
+          "insert",
+          "a7k="
+        ],
+        [
+          "copy",
+          17345,
+          102
+        ],
+        [
+          "insert",
+          "Bro="
+        ],
+        [
+          "copy",
+          17449,
+          102
+        ],
+        [
+          "insert",
+          "obo="
+        ],
+        [
+          "copy",
+          17553,
+          102
+        ],
+        [
+          "insert",
+          "PLs="
+        ],
+        [
+          "copy",
+          17657,
+          102
+        ],
+        [
+          "insert",
+          "1w=="
+        ],
+        [
+          "copy",
+          17760,
+          103
+        ],
+        [
+          "insert",
+          "vg=="
+        ],
+        [
+          "copy",
+          17864,
+          103
+        ],
+        [
+          "insert",
+          "m8g="
+        ],
+        [
+          "copy",
+          17969,
+          102
+        ],
+        [
+          "insert",
+          "hMk="
+        ],
+        [
+          "copy",
+          18073,
+          102
+        ],
+        [
+          "insert",
+          "U8o="
+        ],
+        [
+          "copy",
+          18177,
+          102
+        ],
+        [
+          "insert",
+          "MMs="
+        ],
+        [
+          "copy",
+          18281,
+          102
+        ],
+        [
+          "insert",
+          "Dcw="
+        ],
+        [
+          "copy",
+          18385,
+          102
+        ],
+        [
+          "insert",
+          "9g=="
+        ],
+        [
+          "copy",
+          18488,
+          103
+        ],
+        [
+          "insert",
+          "0w=="
+        ],
+        [
+          "copy",
+          18592,
+          103
+        ],
+        [
+          "insert",
+          "vM4="
+        ],
+        [
+          "copy",
+          18697,
+          102
+        ],
+        [
+          "insert",
+          "VM8="
+        ],
+        [
+          "copy",
+          18801,
+          102
+        ],
+        [
+          "insert",
+          "7A=="
+        ],
+        [
+          "copy",
+          18904,
+          103
+        ],
+        [
+          "insert",
+          "hNA="
+        ],
+        [
+          "copy",
+          19009,
+          102
+        ],
+        [
+          "insert",
+          "HNE="
+        ],
+        [
+          "copy",
+          19113,
+          102
+        ],
+        [
+          "insert",
+          "YdI="
+        ],
+        [
+          "copy",
+          19217,
+          102
+        ],
+        [
+          "insert",
+          "+Q=="
+        ],
+        [
+          "copy",
+          19320,
+          103
+        ],
+        [
+          "insert",
+          "kdM="
+        ],
+        [
+          "copy",
+          19425,
+          102
+        ],
+        [
+          "insert",
+          "KdQ="
+        ],
+        [
+          "copy",
+          19529,
+          102
+        ],
+        [
+          "insert",
+          "i9Q="
+        ],
+        [
+          "copy",
+          19633,
+          102
+        ],
+        [
+          "insert",
+          "7Q=="
+        ],
+        [
+          "copy",
+          19736,
+          103
+        ],
+        [
+          "insert",
+          "T9U="
+        ],
+        [
+          "copy",
+          19841,
+          102
+        ],
+        [
+          "insert",
+          "sdU="
+        ],
+        [
+          "copy",
+          19945,
+          102
+        ],
+        [
+          "insert",
+          "E9Y="
+        ],
+        [
+          "copy",
+          20049,
+          102
+        ],
+        [
+          "insert",
+          "ddY="
+        ],
+        [
+          "copy",
+          20153,
+          102
+        ],
+        [
+          "insert",
+          "1w=="
+        ],
+        [
+          "copy",
+          20256,
+          103
+        ],
+        [
+          "insert",
+          "zw=="
+        ],
+        [
+          "copy",
+          20360,
+          103
+        ],
+        [
+          "insert",
+          "xw=="
+        ],
+        [
+          "copy",
+          20464,
+          103
+        ],
+        [
+          "insert",
+          "vw=="
+        ],
+        [
+          "copy",
+          20568,
+          103
+        ],
+        [
+          "insert",
+          "t94="
+        ],
+        [
+          "copy",
+          20673,
+          102
+        ],
+        [
+          "insert",
+          "7w=="
+        ],
+        [
+          "copy",
+          20776,
+          103
+        ],
+        [
+          "insert",
+          "FeE="
+        ],
+        [
+          "copy",
+          20881,
+          102
+        ],
+        [
+          "insert",
+          "CeI="
+        ],
+        [
+          "copy",
+          20985,
+          102
+        ],
+        [
+          "insert",
+          "zQ=="
+        ],
+        [
+          "copy",
+          21088,
+          103
+        ],
+        [
+          "insert",
+          "IuQ="
+        ],
+        [
+          "copy",
+          21193,
+          2558
+        ]
+      ]
+    },
+    {
+      "path": "JustAnotherNightShift2/Content/Heist/Levels/GamePlay/Loading_W.uexp",
+      "source_sha256": "076ac97e1c5e8413877dee6a8bd92265d1b13ada7f3a2da3471e3e671b513796",
+      "target_sha256": "9c4b6c351136d31653074dfd77440a3e35b7a85d7b8bd645969a04d056f234ff",
+      "source_size": 34507,
+      "target_size": 34672,
+      "ops": [
+        [
+          "copy",
+          0,
+          1479
+        ],
+        [
+          "insert",
+          "FAc="
+        ],
+        [
+          "copy",
+          1481,
+          2
+        ],
+        [
+          "insert",
+          "NAk="
+        ],
+        [
+          "copy",
+          1485,
+          810
+        ],
+        [
+          "insert",
+          "Bq8G"
+        ],
+        [
+          "copy",
+          2302,
+          2
+        ],
+        [
+          "insert",
+          "CwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsL"
+        ],
+        [
+          "copy",
+          2337,
+          1393
+        ],
+        [
+          "insert",
+          "B+gGAA=="
+        ],
+        [
+          "copy",
+          3734,
+          1
+        ],
+        [
+          "insert",
+          "AQE="
+        ],
+        [
+          "copy",
+          3737,
+          3
+        ],
+        [
+          "insert",
+          "HgE="
+        ],
+        [
+          "copy",
+          3742,
+          1
+        ],
+        [
+          "insert",
+          "AA=="
+        ],
+        [
+          "copy",
+          3744,
+          4
+        ],
+        [
+          "insert",
+          "Bg=="
+        ],
+        [
+          "copy",
+          3749,
+          3
+        ],
+        [
+          "copy",
+          2295,
+          40
+        ],
+        [
+          "insert",
+          "ARYGigIAAA=="
+        ],
+        [
+          "copy",
+          2295,
+          42
+        ],
+        [
+          "insert",
+          "BooCAAA="
+        ],
+        [
+          "copy",
+          3730,
+          627
+        ],
+        [
+          "insert",
+          "Ig=="
+        ],
+        [
+          "copy",
+          4358,
+          1688
+        ],
+        [
+          "copy",
+          5993,
+          8
+        ],
+        [
+          "insert",
+          "HgE="
+        ],
+        [
+          "copy",
+          6003,
+          28504
         ]
       ]
     },
@@ -8018,7 +9277,7 @@
     {
       "path": "JustAnotherNightShift2/Content/Heist/Levels/MainMenu/MainMenu_UI/Create_Room_Settings_UI.uexp",
       "source_sha256": "7e6797687c90f4dfd5233a172acde6e8cfe532884f9c9a57eba43f6980949824",
-      "target_sha256": "a9bff2b0762b6147f7146ebdec44e414eadc973a9f14be4aeebc34626c208d10",
+      "target_sha256": "5a743e104d55359a5b9c442f4e4fcf875e682f1b1432451b13a8264a1b55cbbb",
       "source_size": 124684,
       "target_size": 126056,
       "ops": [
@@ -8385,7 +9644,7 @@
         ],
         [
           "insert",
-          "HMj///8kARYG2iIAAAf6JQ=="
+          "HMj///8kARYG2iIAAAfrJQ=="
         ],
         [
           "copy",
@@ -8404,7 +9663,25 @@
         [
           "copy",
           12361,
-          22
+          316
+        ],
+        [
+          "insert",
+          "Bq8Z"
+        ],
+        [
+          "copy",
+          12363,
+          1
+        ],
+        [
+          "insert",
+          "AA=="
+        ],
+        [
+          "copy",
+          12365,
+          18
         ],
         [
           "insert",
@@ -8442,24 +9719,6 @@
           "copy",
           12625,
           52
-        ],
-        [
-          "insert",
-          "Bq8Z"
-        ],
-        [
-          "copy",
-          12363,
-          1
-        ],
-        [
-          "insert",
-          "AA=="
-        ],
-        [
-          "copy",
-          12365,
-          312
         ],
         [
           "insert",
